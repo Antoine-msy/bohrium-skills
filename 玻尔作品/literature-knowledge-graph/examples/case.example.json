@@ -1,0 +1,12 @@
+{
+  "case_id": "sample-kg",
+  "output_contract": {
+    "graph": "知识图谱（节点+边）",
+    "nodes": "实体节点列表",
+    "edges": "关系边列表",
+    "queries": "至少3个查询及结果",
+    "evidence": "证据与来源映射",
+    "alignment": "跨篇对齐/合并与冲突记录",
+    "summary": "图谱概览与统计"
+  }
+}

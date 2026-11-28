@@ -1,0 +1,97 @@
+[
+ {
+  "page": 1,
+  "kind": "title",
+  "text": "A Deterministic Model of Two-Phase Flow"
+ },
+ {
+  "page": 1,
+  "kind": "abstract",
+  "text": "Abstract. We study a reduced two-phase flow model."
+ },
+ {
+  "page": 1,
+  "kind": "keywords",
+  "text": "Keywords: two-phase flow; reduced model; interface speed"
+ },
+ {
+  "page": 1,
+  "kind": "heading",
+  "text": "1. Introduction"
+ },
+ {
+  "page": 1,
+  "kind": "body",
+  "text": "Two-phase displacement is central to porous-media recovery."
+ },
+ {
+  "page": 1,
+  "kind": "caption",
+  "text": "Figure 1. Interface speed rises monotonically with time."
+ },
+ {
+  "page": 1,
+  "kind": "heading",
+  "text": "2. Methods"
+ },
+ {
+  "page": 1,
+  "kind": "body",
+  "text": "We nondimensionalize the momentum balance and retain a single"
+ },
+ {
+  "page": 2,
+  "kind": "caption",
+  "text": "Table 1. Parameter values used in all runs."
+ },
+ {
+  "page": 2,
+  "kind": "table",
+  "text": "Parameter | Value | Unit"
+ },
+ {
+  "page": 2,
+  "kind": "body",
+  "text": "The reduced model is integrated for twenty time units."
+ },
+ {
+  "page": 2,
+  "kind": "heading",
+  "text": "3. Results"
+ },
+ {
+  "page": 2,
+  "kind": "body",
+  "text": "The front speed is linear in the viscosity ratio over the tested range"
+ },
+ {
+  "page": 3,
+  "kind": "heading",
+  "text": "4. Conclusion"
+ },
+ {
+  "page": 3,
+  "kind": "body",
+  "text": "We showed that a one-parameter reduced model captures the measured front"
+ },
+ {
+  "page": 3,
+  "kind": "heading",
+  "text": "References"
+ },
+ {
+  "page": 3,
+  "kind": "reference",
+  "text": "[1] Smith, J. Two-phase flow in Hele-Shaw cells. J. Fluid Mech. 2020."
+ },
+ {
+  "page": 3,
+  "kind": "reference",
+  "text": "[2] Lee, K. Reduced models of interface dynamics. Phys. Rev. Fluids 2021."
+ },
+ {
+  "page": 3,
+  "kind": "reference",
+  "text": "[3] Chen, M. Upwind schemes for porous-media transport. J. Comput. Phys. 2019."
+ }
+]

@@ -1,0 +1,26 @@
+{
+ "sources": [
+  {
+   "source_id": "primary",
+   "doi": "10.1000/primary.1",
+   "title": "Band-Gap Engineering of Methylammonium Lead Iodide via Density Functional Theory",
+   "authors": [
+    "A. First",
+    "B. Second"
+   ],
+   "license": "CC-BY-4.0",
+   "source_hash": "sha256:7305e2c4207fddc19bc70de1e280efff1b032cc7ebd01c5b5b447e1652da7f7a"
+  },
+  {
+   "source_id": "secondary",
+   "doi": "10.2000/secondary.2",
+   "title": "Hybrid-Functional Band Gaps of CsPbI3 and MAPbI3 Perovskites",
+   "authors": [
+    "C. Third",
+    "D. Fourth"
+   ],
+   "license": "CC-BY-4.0",
+   "source_hash": "sha256:5adcbd5044023b67a7cb7e728fc3cfa6b6914e1007d4ece1869034af37a8572f"
+  }
+ ]
+}

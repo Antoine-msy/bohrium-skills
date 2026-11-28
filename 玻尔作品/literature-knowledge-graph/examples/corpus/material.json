@@ -1,0 +1,68 @@
+{
+ "sources": [
+  "primary",
+  "secondary"
+ ],
+ "paragraphs": [
+  {
+   "source_id": "primary",
+   "paragraph_id": "P1",
+   "section": "abstract",
+   "text": "We study the electronic band gap of methylammonium lead iodide (MAPbI3) using density functional theory (DFT). The Perdew-Burke-Ernzerhof (PBE) functional yields a band gap of 1.55 eV, below the experimental value."
+  },
+  {
+   "source_id": "primary",
+   "paragraph_id": "P2",
+   "section": "introduction",
+   "text": "MAPbI3 is a widely used perovskite absorber. Its band gap is a key metric for solar cells, and first-principles methods are often used to predict it."
+  },
+  {
+   "source_id": "primary",
+   "paragraph_id": "P3",
+   "section": "methods",
+   "text": "We performed DFT calculations with the PBE functional and a plane-wave cutoff of 520 eV. The structure was relaxed before the band-gap calculation."
+  },
+  {
+   "source_id": "primary",
+   "paragraph_id": "P4",
+   "section": "results",
+   "text": "The PBE band gap of MAPbI3 is 1.55 eV. This value is 0.2 eV lower than the experimental band gap of 1.75 eV."
+  },
+  {
+   "source_id": "primary",
+   "paragraph_id": "P5",
+   "section": "conclusion",
+   "text": "DFT-PBE underestimates the MAPbI3 band gap. A hybrid functional is needed for quantitative agreement with experiment."
+  },
+  {
+   "source_id": "secondary",
+   "paragraph_id": "S1",
+   "section": "abstract",
+   "text": "We compute band gaps of cesium lead iodide (CsPbI3) and MAPbI3 with the Heyd-Scuseria-Ernzerhof (HSE06) hybrid functional. HSE06 gives 1.70 eV for CsPbI3 and 1.60 eV for MAPbI3."
+  },
+  {
+   "source_id": "secondary",
+   "paragraph_id": "S2",
+   "section": "introduction",
+   "text": "Perovskite solar cells (PSC) need accurate band gaps. DFT with the PBE functional is cheap but underestimates gaps, as reported for MAPbI3."
+  },
+  {
+   "source_id": "secondary",
+   "paragraph_id": "S3",
+   "section": "methods",
+   "text": "We used DFT with the HSE06 functional. The CsPbI3 and MAPbI3 cells were modeled with the same protocol."
+  },
+  {
+   "source_id": "secondary",
+   "paragraph_id": "S4",
+   "section": "results",
+   "text": "HSE06 yields 1.70 eV for CsPbI3 and 1.60 eV for MAPbI3. Compared with the PBE value of 1.55 eV for MAPbI3, HSE06 is closer to experiment."
+  },
+  {
+   "source_id": "secondary",
+   "paragraph_id": "S5",
+   "section": "conclusion",
+   "text": "HSE06 outperforms PBE for perovskite band gaps. The two materials CsPbI3 and MAPbI3 have distinct band gaps and must not be merged."
+  }
+ ]
+}

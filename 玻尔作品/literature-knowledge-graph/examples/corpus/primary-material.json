@@ -1,0 +1,38 @@
+{
+ "source_id": "primary",
+ "doi": "10.1000/primary.1",
+ "title": "Band-Gap Engineering of Methylammonium Lead Iodide via Density Functional Theory",
+ "authors": [
+  "A. First",
+  "B. Second"
+ ],
+ "license": "CC-BY-4.0",
+ "paragraphs": [
+  {
+   "paragraph_id": "P1",
+   "section": "abstract",
+   "text": "We study the electronic band gap of methylammonium lead iodide (MAPbI3) using density functional theory (DFT). The Perdew-Burke-Ernzerhof (PBE) functional yields a band gap of 1.55 eV, below the experimental value."
+  },
+  {
+   "paragraph_id": "P2",
+   "section": "introduction",
+   "text": "MAPbI3 is a widely used perovskite absorber. Its band gap is a key metric for solar cells, and first-principles methods are often used to predict it."
+  },
+  {
+   "paragraph_id": "P3",
+   "section": "methods",
+   "text": "We performed DFT calculations with the PBE functional and a plane-wave cutoff of 520 eV. The structure was relaxed before the band-gap calculation."
+  },
+  {
+   "paragraph_id": "P4",
+   "section": "results",
+   "text": "The PBE band gap of MAPbI3 is 1.55 eV. This value is 0.2 eV lower than the experimental band gap of 1.75 eV."
+  },
+  {
+   "paragraph_id": "P5",
+   "section": "conclusion",
+   "text": "DFT-PBE underestimates the MAPbI3 band gap. A hybrid functional is needed for quantitative agreement with experiment."
+  }
+ ],
+ "source_hash": "sha256:7305e2c4207fddc19bc70de1e280efff1b032cc7ebd01c5b5b447e1652da7f7a"
+}

@@ -1,0 +1,106 @@
+{
+  "meta": {
+    "title": "A Deterministic Model of Two-Phase Flow",
+    "author": "A. Author, B. Coauthor",
+    "source": "sample_paper.pdf",
+    "audience": "组会汇报",
+    "duration_min": 12,
+    "max_slides": 12,
+    "mainline": [
+      "问题：双相驱替中，界面速度能否写成黏度比的闭式函数？",
+      "方法：无量纲动量平衡，保留单一黏度比参数，迎风格式离散。",
+      "关键结果：界面速度随黏度比线性变化（斜率 0.81），界面位置误差小于 5%。",
+      "限制：忽略表面张力，窄通道不适用。"
+    ]
+  },
+  "slides": [
+    {
+      "kind": "title",
+      "title": "A Deterministic Model of Two-Phase Flow",
+      "bullets": ["A. Author, B. Coauthor", "Group meeting, 12 min"],
+      "notes": ["开场：这是多孔介质驱替的简化建模工作。", "先给结论：单参数模型就能复现界面位置。"],
+      "evidence": [{"page": 1, "kind": "title", "ref": "title", "label": "论文标题", "quote": "A Deterministic Model of Two-Phase Flow"}]
+    },
+    {
+      "kind": "section",
+      "title": "Research Question",
+      "bullets": ["问题边界与未知量"],
+      "notes": ["过渡：先交代问题背景。", "强调：不是精算流场，而是保界面位置。"],
+      "evidence": [{"page": 1, "kind": "body", "ref": "Sec. 1", "label": "引言", "quote": "Our main question is whether the interface speed can be written as a closed function of the viscosity ratio."}]
+    },
+    {
+      "kind": "content",
+      "title": "Problem setting",
+      "bullets": ["Hele-Shaw cell, fixed injection rate", "Full-interface models: accurate but costly", "Coarse models: cheap but lose the front"],
+      "notes": ["两个极端方法各有短板。", "被问到时补充：Hele-Shaw 是窄间隙两平板近似。"],
+      "evidence": [{"page": 1, "kind": "body", "ref": "Sec. 1", "label": "引言", "quote": "Existing models either resolve the full interface at high cost, or lose the front position entirely."}]
+    },
+    {
+      "kind": "content",
+      "title": "Research question",
+      "bullets": ["Can interface speed be a closed function of the viscosity ratio?", "Keep the front as an explicit variable"],
+      "notes": ["这是本文要回答的唯一问题。", "与现有模型的差异：显式保留界面位置。"],
+      "evidence": [{"page": 1, "kind": "body", "ref": "Sec. 1", "label": "引言", "quote": "We derive a reduced model that keeps the front as an explicit variable."}]
+    },
+    {
+      "kind": "section",
+      "title": "Methods",
+      "bullets": ["Reduced model and discretization"],
+      "notes": ["过渡：进入方法。", "一句话：无量纲化 + 单参数封闭。"],
+      "evidence": [{"page": 1, "kind": "heading", "ref": "Sec. 2", "label": "章节", "quote": "2. Methods"}]
+    },
+    {
+      "kind": "content",
+      "title": "Reduced model",
+      "bullets": ["Nondimensional momentum balance", "Single viscosity-ratio parameter", "Front-speed law closed without free parameters"],
+      "notes": ["关键是‘无自由参数’。", "被问到时：对细胞宽度积分完成封闭。"],
+      "evidence": [{"page": 1, "kind": "body", "ref": "Sec. 2", "label": "方法", "quote": "We nondimensionalize the momentum balance and retain a single viscosity ratio parameter."}]
+    },
+    {
+      "kind": "content",
+      "title": "Parameters",
+      "bullets": ["viscosity ratio 0.42", "injection rate 1.35 mL/min", "cell width 2.50 mm"],
+      "image": "media/media_02.png",
+      "image_caption": "Table 1 (page 2)",
+      "notes": ["参数范围都在这张表。", "数值直接来自论文表 1，未改动。"],
+      "evidence": [{"page": 2, "kind": "caption", "ref": "Table 1", "label": "表 1 题注", "quote": "Table 1. Parameter values used in all runs."}]
+    },
+    {
+      "kind": "section",
+      "title": "Results",
+      "bullets": ["Two quantitative findings"],
+      "notes": ["过渡：进入结果。", "两个结果：线性关系 + 5% 误差。"],
+      "evidence": [{"page": 2, "kind": "heading", "ref": "Sec. 3", "label": "章节", "quote": "3. Results"}]
+    },
+    {
+      "kind": "content",
+      "title": "Front speed is linear in viscosity ratio",
+      "bullets": ["Slope 0.81 over the tested range", "Deterministic, cheap to evaluate"],
+      "notes": ["这是主结果。", "被问到时：斜率来自拟合，不是假设。"],
+      "evidence": [{"page": 2, "kind": "body", "ref": "Sec. 3", "label": "结果", "quote": "The front speed is linear in the viscosity ratio over the tested range, with a slope of 0.81."}]
+    },
+    {
+      "kind": "content",
+      "title": "Matches within 5%",
+      "bullets": ["Front position matches reference within 5%", "Largest deviation near inlet (first-order upwind)"],
+      "image": "media/media_01.png",
+      "image_caption": "Figure 1 (page 1)",
+      "notes": ["误差来源是进口处的一阶迎风格式。", "这张图是界面速度随时间的示意。"],
+      "evidence": [{"page": 1, "kind": "caption", "ref": "Fig. 1", "label": "图 1 题注", "quote": "Figure 1. Interface speed rises monotonically with time."}]
+    },
+    {
+      "kind": "content",
+      "title": "Limitations",
+      "bullets": ["Surface tension neglected", "Matters for narrow cells", "Future: add a curvature term"],
+      "notes": ["主动讲限制，比被问到再讲更稳。", "窄通道是适用边界。"],
+      "evidence": [{"page": 3, "kind": "body", "ref": "Sec. 4", "label": "结论", "quote": "surface tension, which matters for narrow cells."}]
+    },
+    {
+      "kind": "conclusion",
+      "title": "Summary",
+      "bullets": ["One-parameter reduced model captures the front", "Linear speed law, <5% error", "Limit: no surface tension"],
+      "notes": ["收尾：一句话带走。", "感谢，开放提问。"],
+      "evidence": [{"page": 3, "kind": "body", "ref": "Sec. 4", "label": "结论", "quote": "We showed that a one-parameter reduced model captures the measured front position."}]
+    }
+  ]
+}
