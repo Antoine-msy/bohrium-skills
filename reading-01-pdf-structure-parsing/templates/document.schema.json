@@ -1,0 +1,102 @@
+{
+ "": "http://json-schema.org/draft-07/schema#",
+ "title": "document.json (pdf-structure/v1)",
+ "type": "object",
+ "required": [
+  "schema",
+  "source",
+  "method",
+  "pages",
+  "sections",
+  "tables",
+  "warnings"
+ ],
+ "properties": {
+  "schema": {
+   "type": "string"
+  },
+  "source": {
+   "type": "string"
+  },
+  "method": {
+   "type": "string"
+  },
+  "pages": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "n",
+     "blocks"
+    ],
+    "properties": {
+     "n": {
+      "type": "integer"
+     },
+     "gutter": {
+      "type": [
+       "integer",
+       "null"
+      ]
+     },
+     "lines": {
+      "type": "integer"
+     },
+     "blocks": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "required": [
+        "id",
+        "page",
+        "kind",
+        "order",
+        "text"
+       ],
+       "properties": {
+        "id": {
+         "type": "string"
+        },
+        "page": {
+         "type": "integer"
+        },
+        "kind": {
+         "enum": [
+          "heading",
+          "para",
+          "caption",
+          "table",
+          "formula",
+          "reference",
+          "footer"
+         ]
+        },
+        "order": {
+         "type": "integer"
+        },
+        "text": {
+         "type": "string"
+        },
+        "table": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "sections": {
+   "type": "array"
+  },
+  "tables": {
+   "type": "array"
+  },
+  "warnings": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   }
+  }
+ }
+}

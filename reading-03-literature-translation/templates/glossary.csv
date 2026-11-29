@@ -1,0 +1,4 @@
+term_id,source_term,target_term,variants,note
+T1,Capacitive deionization (CDI),电容去离子（CDI）,电容去盐,首次出现给全称与缩写
+T2,salt adsorption capacity (SAC),盐吸附容量（SAC）,盐吸附量,统一为"盐吸附容量"
+T3,mesopore fraction,介孔占比,介孔比例;介孔率,统一为"介孔占比"

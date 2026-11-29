@@ -1,0 +1,17 @@
+{
+ "": "示例（虚构）：演示输入契约。正式案例以平台 /input/case.json 为准。",
+ "case_id": "demo-parse-0001",
+ "task": "解析这篇 PDF，输出结构化文档与 Markdown",
+ "language": "en",
+ "output_contract": {
+  "required_fields": [
+   "case_id",
+   "pages",
+   "method"
+  ],
+  "required_files": [
+   "document.json",
+   "document.md"
+  ]
+ }
+}

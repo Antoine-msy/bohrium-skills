@@ -1,0 +1,33 @@
+{
+  "arm_version": "1.1",
+  "paper": {
+    "title": "PDF structure parsing for two-column research papers",
+    "authors": "skill author",
+    "challenge_id": "product-arena-08-3027d350",
+    "target_claims": [
+      "两栏论文的阅读顺序可按页面栏缝还原（通栏 → 左栏 → 右栏）",
+      "页眉页脚被识别为 footer，不进入正文",
+      "章节标题与图表题注可被分类，表格可转 Markdown"
+    ]
+  },
+  "entrypoint": "src/reproduce.py",
+  "entrypoint_args": ["--input", "/input", "--out", "execution/results"],
+  "execution": {
+    "command": "python3 src/reproduce.py --input /input --out execution/results",
+    "ran_at": "2026-11-29T12:24:38Z",
+    "wall_time_s": 0.8,
+    "artifacts": [
+      {"id": "A1", "path": "execution/results/document.json", "format": "json", "description": "结构化解析结果"},
+      {"id": "A2", "path": "execution/results/document.md", "format": "markdown", "description": "按阅读顺序的 Markdown"},
+      {"id": "A3", "path": "execution/run.log", "format": "text", "description": "本次运行日志"}
+    ]
+  },
+  "expected_outputs": [
+    {"name": "document.json", "produced_by": ["A1"], "comparison_method": "exact_match"},
+    {"name": "document.md", "produced_by": ["A2"], "comparison_method": "exact_match"}
+  ],
+  "characterization": {"path": "characterization.json"},
+  "trace": {"files": ["trace/trace.jsonl"], "step_count": 6},
+  "environment": {"python": "3.8+", "dependencies": "stdlib only; pdftotext optional"},
+  "provenance": {"skill": "weekly-skill", "skill_version": "1.0.0"}
+}

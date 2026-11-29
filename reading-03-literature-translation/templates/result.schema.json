@@ -1,0 +1,52 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "paper-translator/result/v1",
+  "title": "result.json — 文献翻译结构化结果",
+  "type": "object",
+  "required": ["case_id", "status", "deliverables", "counts", "uncertainties"],
+  "properties": {
+    "schema": { "type": "string" },
+    "case_id": { "type": "string", "minLength": 1 },
+    "status": { "enum": ["success", "partial", "failed"] },
+    "source": { "type": "string" },
+    "source_lang": { "enum": ["zh", "en"] },
+    "target_lang": { "enum": ["zh", "en"] },
+    "summary": { "type": "string" },
+    "deliverables": {
+      "type": "object",
+      "required": ["bilingual", "translation"],
+      "additionalProperties": { "type": "string" }
+    },
+    "counts": {
+      "type": "object",
+      "required": ["units", "translated"],
+      "properties": {
+        "units": { "type": "integer" },
+        "translated": { "type": "integer" },
+        "headings": { "type": "integer" },
+        "captions": { "type": "integer" },
+        "formulas": { "type": "integer" }
+      }
+    },
+    "inputs": { "type": "array", "items": { "type": "object" } },
+    "checks": {
+      "type": "object",
+      "properties": {
+        "errors": { "type": ["integer", "null"] },
+        "warnings": { "type": ["integer", "null"] },
+        "passed": { "type": ["boolean", "null"] },
+        "report": { "type": "string" }
+      }
+    },
+    "manual_confirm": { "type": "array", "items": { "type": "string" } },
+    "uncertainties": { "type": "array", "items": { "type": "string" } },
+    "limits": { "type": "array", "items": { "type": "string" } },
+    "assumptions": { "type": "array", "items": { "type": "string" } },
+    "output_contract": { "type": "object" },
+    "sources": { "type": "array" },
+    "uncertainty": { "type": "array" },
+    "changes": { "type": "array" },
+    "runtime": { "type": "object" }
+  },
+  "additionalProperties": true
+}

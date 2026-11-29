@@ -1,0 +1,58 @@
+{
+  "deviations_from_paper": [
+    {
+      "item": "OCR",
+      "paper_expectation": "扫描版 PDF 需要 OCR 才能解析",
+      "actual": "本解析器不内置 OCR；无文字层时如实返回空结果并给出警告",
+      "impact": "扫描件解析覆盖为 0，需先 OCR 再运行",
+      "mitigation": "run.log 与 document.json.warnings 明确标注；下游任务据此跳过而非编造"
+    },
+    {
+      "item": "表格结构",
+      "paper_expectation": "任意复杂表格（合并单元格、多层表头）可还原",
+      "actual": "仅识别用空白对齐的表格，转成 Markdown；合并单元格与跨页续表不处理",
+      "impact": "复杂表格可能退化为正文行",
+      "mitigation": "tables[] 为空且明显有表时在 warnings 提示，交人工或专用表格工具"
+    },
+    {
+      "item": "双栏顺序",
+      "paper_expectation": "所有多栏版式都能正确排序",
+      "actual": "按页内栏缝统计还原；单页三栏以上、或栏宽不一致时可能失效",
+      "impact": "极少数版式仍可能串栏",
+      "mitigation": "pages[].gutter 记录判定结果，便于人工复核"
+    }
+  ],
+  "envelope": [
+    {
+      "property": "page_count",
+      "tested_range": "1–200 页（--max-pages 上限）",
+      "note": "超过上限的页不解析，warnings 记录"
+    },
+    {
+      "property": "text_layer",
+      "tested_range": "有文字层的 PDF",
+      "note": "无文字层返回空并警告"
+    }
+  ],
+  "failure_modes": [
+    {
+      "mode": "scanned_pdf",
+      "detection": "pdftotext 输出为空且 pypdf/fitz 也取不到文本",
+      "behaviour": "document.json.pages=[]，warnings=['无法提取文字层：可能是扫描件，需要 OCR']",
+      "recovery": "先 OCR 再解析"
+    },
+    {
+      "mode": "cid_font",
+      "detection": "内置内容流解析出的是字形码而非可读文本",
+      "behaviour": "文本不可读，warnings 标注",
+      "recovery": "安装 poppler（pdftotext）后重试"
+    }
+  ],
+  "sensitivity": [
+    {
+      "parameter": "gutter 检测阈值",
+      "value": "同一列被 ≥ max(3, 行数/3) 行覆盖",
+      "effect": "阈值过高会漏判双栏（串行），过低会把表格当成栏缝"
+    }
+  ]
+}
