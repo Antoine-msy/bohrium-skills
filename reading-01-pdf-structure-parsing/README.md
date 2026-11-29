@@ -11,7 +11,7 @@
 ├── scripts/parse_pdf.py
 ├── references/  templates/
 ├── src/reproduce.py
-├── execution/{run.log,results/}
+├── results/{run.log,document.json,document.md,tables/}
 ├── characterization.json  arm_manifest.json  trace/trace.jsonl
 └── examples/make_demo_pdf.py
 ```
@@ -24,7 +24,7 @@
 ```bash
 python3 scripts/parse_pdf.py --input paper.pdf --out results
 # 或
-python3 src/reproduce.py --input /input --out execution/results
+python3 src/reproduce.py --input /input --out results
 ```
 
 ## 3. 输出
@@ -64,7 +64,7 @@ python3 src/reproduce.py --input /input --out execution/results
 ## 7. 示例
 
 `examples/make_demo_pdf.py` 生成一份两栏演示 PDF（纯文本脚本，不含二进制），
-`execution/run.log` 与 `execution/results/` 是该演示的真实运行产物。
+`results/run.log` 与 `results/` 是该演示的真实运行产物。
 
 ## 8. 维护
 

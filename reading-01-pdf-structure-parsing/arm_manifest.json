@@ -11,20 +11,22 @@
     ]
   },
   "entrypoint": "src/reproduce.py",
-  "entrypoint_args": ["--input", "/input", "--out", "execution/results"],
+  "entrypoint_args": ["--input", "/input", "--out", "results"],
   "execution": {
-    "command": "python3 src/reproduce.py --input /input --out execution/results",
-    "ran_at": "2026-11-29T12:24:38Z",
-    "wall_time_s": 0.8,
+    "command": "python3 src/reproduce.py --input /input --out results",
+    "ran_at": "2026-11-29T15:05:21Z",
+    "wall_time_s": 1.2,
+    "exit_code": 0,
+    "log_path": "results/run.log",
     "artifacts": [
-      {"id": "A1", "path": "execution/results/document.json", "format": "json", "description": "结构化解析结果"},
-      {"id": "A2", "path": "execution/results/document.md", "format": "markdown", "description": "按阅读顺序的 Markdown"},
-      {"id": "A3", "path": "execution/run.log", "format": "text", "description": "本次运行日志"}
+      {"id": "A1", "path": "results/document.json", "type": "data", "format": "json", "description": "结构化解析结果"},
+      {"id": "A2", "path": "results/document.md", "type": "data", "format": "txt", "description": "按阅读顺序的 Markdown"},
+      {"id": "A3", "path": "results/run.log", "type": "log", "format": "txt", "description": "本次运行日志"}
     ]
   },
   "expected_outputs": [
-    {"name": "document.json", "produced_by": ["A1"], "comparison_method": "exact_match"},
-    {"name": "document.md", "produced_by": ["A2"], "comparison_method": "exact_match"}
+    {"name": "document.json", "type": "data", "produced_by": ["A1"], "comparison_method": "exact_match"},
+    {"name": "document.md", "type": "data", "produced_by": ["A2"], "comparison_method": "exact_match"}
   ],
   "characterization": {"path": "characterization.json"},
   "trace": {"files": ["trace/trace.jsonl"], "step_count": 6},

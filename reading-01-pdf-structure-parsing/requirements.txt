@@ -1,0 +1,3 @@
+# 可选依赖：有则用 pdfplumber/pypdf 提取版面文本，无则回退 pdftotext / 内置解析
+pypdf
+pdfplumber

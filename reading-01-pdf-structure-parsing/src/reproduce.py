@@ -3,10 +3,10 @@
 """reproduce.py — 评测入口：把 /input 下的 PDF 解析成结构化结果。
 
 用法：
-  python3 src/reproduce.py --input /input --out execution/results
+  python3 src/reproduce.py --input /input --out results
 输出：
   <out>/document.json、<out>/document.md、<out>/tables/*.md
-  stdout 即本次运行日志（评测会收进 execution/run.log）
+  stdout 即本次运行日志（评测会收进 results/run.log）
 """
 
 import argparse
@@ -29,7 +29,7 @@ def log(msg):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--input", default="/input")
-    ap.add_argument("--out", default=os.path.join(ROOT, "execution", "results"))
+    ap.add_argument("--out", default=os.path.join(ROOT, "results"))
     ap.add_argument("--max-pages", type=int, default=200)
     args = ap.parse_args()
 

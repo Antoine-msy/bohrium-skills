@@ -1,0 +1,126 @@
+{
+ "schema": "pdf-structure/v1",
+ "source": "two_column_demo.pdf",
+ "method": "stdlib-layout",
+ "pages": [
+  {
+   "n": 1,
+   "gutter": 50,
+   "lines": 8,
+   "blocks": [
+    {
+     "id": "B1",
+     "page": 1,
+     "kind": "para",
+     "order": 1,
+     "text": "Two-column layout demo: pore-engineered carbon electrodes"
+    },
+    {
+     "id": "B2",
+     "page": 1,
+     "kind": "heading",
+     "order": 2,
+     "text": "1 Introduction"
+    },
+    {
+     "id": "B3",
+     "page": 1,
+     "kind": "para",
+     "order": 3,
+     "text": "Capacitive deionization stores ions in the"
+    },
+    {
+     "id": "B4",
+     "page": 1,
+     "kind": "para",
+     "order": 4,
+     "text": "double layer of porous carbon electrodes."
+    },
+    {
+     "id": "B5",
+     "page": 1,
+     "kind": "para",
+     "order": 5,
+     "text": "The salt adsorption capacity depends on the"
+    },
+    {
+     "id": "B6",
+     "page": 1,
+     "kind": "para",
+     "order": 6,
+     "text": "surface area and the mesopore fraction, which"
+    },
+    {
+     "id": "B7",
+     "page": 1,
+     "kind": "para",
+     "order": 7,
+     "text": "usually change together during activation."
+    },
+    {
+     "id": "B8",
+     "page": 1,
+     "kind": "footer",
+     "order": 8,
+     "text": "3  Page 1"
+    },
+    {
+     "id": "B9",
+     "page": 1,
+     "kind": "heading",
+     "order": 9,
+     "text": "2 Results"
+    },
+    {
+     "id": "B10",
+     "page": 1,
+     "kind": "para",
+     "order": 10,
+     "text": "AC-700 reached 12.3 mg/g at 1.2 V, while"
+    },
+    {
+     "id": "B11",
+     "page": 1,
+     "kind": "para",
+     "order": 11,
+     "text": "AC-600 reached 8.1 mg/g under the same"
+    },
+    {
+     "id": "B12",
+     "page": 1,
+     "kind": "para",
+     "order": 12,
+     "text": "conditions [3]. The difference was not"
+    },
+    {
+     "id": "B13",
+     "page": 1,
+     "kind": "para",
+     "order": 13,
+     "text": "significant at 1.4 V [4]. Figure 1 shows"
+    },
+    {
+     "id": "B14",
+     "page": 1,
+     "kind": "para",
+     "order": 14,
+     "text": "the adsorption isotherms at 77 K."
+    }
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "title": "1 Introduction",
+   "page": 1,
+   "block": "B2"
+  },
+  {
+   "title": "2 Results",
+   "page": 1,
+   "block": "B9"
+  }
+ ],
+ "tables": [],
+ "warnings": []
+}

@@ -102,9 +102,9 @@ SKILL.md  README.md
 scripts/parse_pdf.py
 references/reading-order.md  references/structure.md  references/failure-and-recovery.md
 templates/result.schema.json  templates/case.example.json  templates/prompts.md
-src/reproduce.py            # 评测入口：/input → execution/results
-execution/run.log           # 一次真实运行的日志
-execution/results/          # 该次运行的产物（document.json / document.md / tables）
+src/reproduce.py            # 评测入口：/input → results
+results/run.log             # 一次真实运行的日志
+results/                    # 该次运行的产物（document.json / document.md / tables）
 characterization.json       # 与"理想解析"的偏差、失效模式、敏感性
 arm_manifest.json           # ARM 清单
 trace/trace.jsonl           # 运行轨迹（typed steps）
