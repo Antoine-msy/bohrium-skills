@@ -1,0 +1,10 @@
+{
+  "papers": [
+    {"id": "primary", "doi": "10.0000/PRIM-0001",
+     "title": "Mesopore-engineered carbon electrodes for capacitive deionization",
+     "authors": "Chen L., Zhao Y.", "license": "CC-BY-4.0", "source_hash": "prim-hash-abc"},
+    {"id": "secondary", "doi": "10.0000/SEC-0002",
+     "title": "Nitrogen-doped mesoporous carbon for ion storage",
+     "authors": "Park J., Han M.", "license": "CC-BY-4.0", "source_hash": "sec-hash-def"}
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "entity",
+  "type": "object",
+  "required": ["id", "paper", "type", "label", "mentions"],
+  "properties": {
+    "id": {"type": "string"},
+    "paper": {"enum": ["primary", "secondary"]},
+    "type": {"enum": ["researcher", "material", "method", "task", "metric", "conclusion", "dataset"]},
+    "label": {"type": "string"},
+    "aliases": {"type": "array", "items": {"type": "string"}},
+    "mentions": {
+      "type": "array", "minItems": 1,
+      "items": {
+        "type": "object", "required": ["paragraph_id", "quote"],
+        "properties": {"paragraph_id": {"type": "string"}, "quote": {"type": "string"}}
+      }
+    }
+  }
+}
