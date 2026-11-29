@@ -1,0 +1,341 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/nanopublication-evidence-forge/result-v2.schema.json",
+  "title": "Nanopublication Evidence Forge result",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "case_id",
+    "status",
+    "output_contract",
+    "answer",
+    "answer_claim_map",
+    "claims",
+    "sources",
+    "uncertainties",
+    "conflicts",
+    "quality_checks",
+    "change_log"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "nanopublication-evidence-forge/v2.2"
+    },
+    "case_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "status": {
+      "enum": [
+        "success",
+        "partial",
+        "uncertain",
+        "refused",
+        "failed"
+      ]
+    },
+    "status_detail": {
+      "type": "string"
+    },
+    "output_contract": {},
+    "required_contract_fields": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "contract_coverage": {
+      "type": "object",
+      "required": [
+        "required",
+        "provided",
+        "missing",
+        "complete"
+      ],
+      "properties": {
+        "required": {
+          "type": "array"
+        },
+        "provided": {
+          "type": "array"
+        },
+        "missing": {
+          "type": "array"
+        },
+        "complete": {
+          "type": "boolean"
+        }
+      }
+    },
+    "answer": {},
+    "answer_claim_map": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      }
+    },
+    "claims": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/claim"
+      }
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/source"
+      }
+    },
+    "uncertainties": {
+      "type": "array"
+    },
+    "conflicts": {
+      "type": "array"
+    },
+    "quality_checks": {
+      "type": "object",
+      "required": [
+        "passed",
+        "errors",
+        "warnings",
+        "checks"
+      ]
+    },
+    "change_log": {
+      "type": "array"
+    },
+    "generated_at": {
+      "type": "string"
+    }
+  },
+  "$defs": {
+    "claim": {
+      "type": "object",
+      "required": [
+        "claim_id",
+        "assertion",
+        "subject",
+        "relation",
+        "object",
+        "conditions",
+        "claim_type",
+        "support",
+        "evidence",
+        "confidence",
+        "confidence_basis",
+        "review_status",
+        "identifier"
+      ],
+      "properties": {
+        "claim_id": {
+          "type": "string"
+        },
+        "assertion": {
+          "type": "string",
+          "minLength": 1
+        },
+        "subject": {},
+        "relation": {
+          "type": "string"
+        },
+        "object": {},
+        "value": {},
+        "measurement": {
+          "type": [
+            "object",
+            "null"
+          ],
+          "properties": {
+            "value": {},
+            "unit": {},
+            "statistic": {},
+            "comparator": {},
+            "denominator": {},
+            "uncertainty": {},
+            "conditions": {}
+          }
+        },
+        "conditions": {
+          "type": "array"
+        },
+        "population_or_sample": {},
+        "polarity": {
+          "type": "string"
+        },
+        "claim_type": {
+          "type": "string"
+        },
+        "support": {
+          "enum": [
+            "direct",
+            "indirect"
+          ]
+        },
+        "evidence": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/evidence"
+          }
+        },
+        "premises": {
+          "type": "array"
+        },
+        "confidence": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "confidence_basis": {
+          "type": "array"
+        },
+        "limitations": {
+          "type": "array"
+        },
+        "review_status": {
+          "enum": [
+            "verified",
+            "needs_review"
+          ]
+        },
+        "review_reasons": {
+          "type": "array"
+        },
+        "identifier": {
+          "type": "string"
+        }
+      }
+    },
+    "evidence": {
+      "type": "object",
+      "required": [
+        "evidence_id",
+        "source_id",
+        "quote",
+        "location",
+        "support",
+        "anchored"
+      ],
+      "properties": {
+        "evidence_id": {
+          "type": "string"
+        },
+        "source_id": {
+          "type": "string"
+        },
+        "quote": {
+          "type": "string",
+          "minLength": 1
+        },
+        "quote_sha256": {
+          "type": "string"
+        },
+        "support": {
+          "enum": [
+            "direct",
+            "indirect"
+          ]
+        },
+        "anchored": {
+          "type": "boolean"
+        },
+        "location": {
+          "$ref": "#/$defs/location"
+        }
+      }
+    },
+    "location": {
+      "type": "object",
+      "required": [
+        "char_start",
+        "char_end",
+        "unit_id"
+      ],
+      "properties": {
+        "page": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "page_label": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "section": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "paragraph": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "char_start": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "char_end": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "unit_id": {
+          "type": "string"
+        },
+        "row": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "json_path": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "source": {
+      "type": "object",
+      "required": [
+        "source_id",
+        "path",
+        "sha256",
+        "metadata",
+        "extraction"
+      ],
+      "properties": {
+        "source_id": {
+          "type": "string"
+        },
+        "path": {
+          "type": "string"
+        },
+        "sha256": {
+          "type": "string"
+        },
+        "media_type": {
+          "type": "string"
+        },
+        "metadata": {
+          "type": "object"
+        },
+        "extraction": {
+          "type": "object"
+        },
+        "metadata_complete": {
+          "type": "boolean"
+        }
+      }
+    }
+  }
+}

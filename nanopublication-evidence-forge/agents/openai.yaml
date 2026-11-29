@@ -1,0 +1,4 @@
+interface:
+  display_name: "Nanopublication Evidence Forge"
+  short_description: "Evidence-anchored paper claim extraction"
+  default_prompt: "Use $nanopublication-evidence-forge to answer the supplied case, extract falsifiable claims, run the three-pass evidence audit, map each answer field to claim IDs, and write validated result.json and claims.jsonl exports."
